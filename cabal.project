@@ -1,0 +1,7 @@
+packages: .
+          /home/shae/build/hwsl2-haskell
+
+-- source-repository-package
+--     type: git
+--     location: https://github.com/shapr/hwsl2-haskell.git
+--     tag: 051b8171fd4195dae55b564403e3045e19dbbc18

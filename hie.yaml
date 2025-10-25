@@ -1,0 +1,8 @@
+cradle:
+  cabal:
+    - path: "./src"
+      component: "lib:mhsync"
+    - path: "./test"
+      component: "test:mhsync-tests"
+    - path: "./app"
+      component: "exe:mhsync"
