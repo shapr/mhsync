@@ -1,5 +1,24 @@
 {
   "nodes": {
+    "hwsl2-haskell": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1726659797,
+        "narHash": "sha256-+F39CkizJjMjW5QkjcCaukCGiuySHIATsysNPA7vfxE=",
+        "ref": "mangoiv/newer-ghc-compat",
+        "rev": "051b8171fd4195dae55b564403e3045e19dbbc18",
+        "revCount": 119,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/mangoiv/hwsl2-haskell"
+      },
+      "original": {
+        "ref": "mangoiv/newer-ghc-compat",
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/mangoiv/hwsl2-haskell"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1761173472,
@@ -18,6 +37,7 @@
     },
     "root": {
       "inputs": {
+        "hwsl2-haskell": "hwsl2-haskell",
         "nixpkgs": "nixpkgs"
       }
     }

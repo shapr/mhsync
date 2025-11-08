@@ -1,5 +1,6 @@
 module Core where
 
+import Data.FingerTree
 import Data.Hash.SL2
 
 -- optimal golom ruler of order 28
