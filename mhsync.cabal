@@ -57,6 +57,7 @@ library
 
   exposed-modules:
       Core
+      HashRope
 
   hs-source-dirs:
       src
